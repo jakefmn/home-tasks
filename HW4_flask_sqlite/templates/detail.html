@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>{{ track.name }}</h1>
+<dl>
+  <dt>Исполнитель</dt><dd>{{ track.artist }}</dd>
+  <dt>Длительность</dt><dd>{{ track.duration }} сек.</dd>
+</dl>
+<div class="actions">
+  <a class="button" href="{{ url_for('track_form', track_id=track.id) }}">Редактировать</a>
+  <form method="post" action="{{ url_for('delete', track_id=track.id) }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="delete">Удалить</button>
+  </form>
+</div>
+<p><a href="{{ url_for('index') }}">К плейлисту</a></p>
+{% endblock %}

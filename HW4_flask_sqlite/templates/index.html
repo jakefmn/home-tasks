@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Мой плейлист</h1>
+<p>Песен: {{ tracks|length }}. Общая длительность: {{ total }} сек.</p>
+<a class="button" href="{{ url_for('track_form') }}">Добавить песню</a>
+{% if tracks %}
+<ul class="tracks">
+  {% for track in tracks %}
+    <li><a href="{{ url_for('detail', track_id=track.id) }}">{{ track.name }}</a>
+      <span>{{ track.artist }} · {{ track.duration }} сек.</span></li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>В плейлисте пока нет песен.</p>
+{% endif %}
+{% endblock %}

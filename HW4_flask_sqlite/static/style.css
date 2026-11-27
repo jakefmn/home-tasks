@@ -1,0 +1,17 @@
+:root { font: 17px/1.55 system-ui, sans-serif; color: #e7edf9; background: #141925; }
+body { max-width: 48rem; margin: auto; padding: 1rem; }
+a { color: #a1caff; }
+header, header form, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+header { justify-content: space-between; border-bottom: 1px solid #45536c; padding-bottom: 1rem; }
+main { padding: 1rem 0; }
+h1, .tracks { overflow-wrap: anywhere; }
+button, .button { display: inline-block; border: 1px solid #6383af; border-radius: .4rem; padding: .45rem .8rem; color: #f2f7ff; background: #273f62; font: inherit; text-decoration: none; cursor: pointer; }
+.delete { background: #542d3b; border-color: #ae7183; }
+.fields { display: grid; gap: .85rem; max-width: 25rem; }
+.fields button { justify-self: start; }
+label, .tracks span { display: block; }
+input { display: block; width: 100%; box-sizing: border-box; padding: .45rem; background: #20293b; color: inherit; border: 1px solid #7987a0; border-radius: .3rem; font: inherit; }
+.tracks { padding-left: 0; list-style: none; }
+.tracks li { padding: .7rem 0; border-bottom: 1px solid #45536c; }
+.tracks span, small { color: #bac6db; }
+.error { color: #ffb6bf; }
